@@ -474,7 +474,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </footer>
+          <p>Independent guide. This site is not the official NPZ Trading site and is not run by or affiliated with NPZ Trading.</p><p>Nothing on this site is financial advice.</p><p>Affiliate disclosure: links to Whop on this site are affiliate links. We may earn a commission from the seller at no extra cost to you.</p></footer>
         </main>
       </div>
     </>
